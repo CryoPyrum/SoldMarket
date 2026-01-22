@@ -17,18 +17,21 @@ montre : les gains journalié, les pertes et a quel moment de la journé, si y'a
 
 
 
-Ecriture simplifié et esthetique:
+Ecriture simplifié :
 
 Le bot doit :
-Etre automatique
-Python ou typescript
-Mise sur le up et down en fonction des mouvement de masse
-Met le plus au début et a l'ouverture du marché quand les volume sont bas
-fait attention a l'argent mis sur le marché et a l'influence que peut avoir son impacte monétaire en fonction de l'argent misé au total par les gens (y'a ecrit normalement cb d'argent est mise en jeu)
-La somme maximal a mettre ne doit pas étre indiscret, le bot doit étre discret et de preference ne pas degouté les gens
-il est donc preferable d'abordé une strategie ou le bot n'est pas omnipresent tt au long mais qu'a certains moments
-il comprend que entre 1 minute et la quinzieme, le trade n'est pas du tout le meme
-s'adapte en consequence (a 15 minute les tensions sont basse, parfois le cours gagne ou perd enormement, ça laisse quand meme de l'espoir au gens par la suite) (a 10 minute, le gagnant commence a se faire voir, les trades sont calme mais un parti peut gagné mais en tout cas, ça change bcp de coté entre up et l'autre), a 5 minute ça eclate et tt le monde mise sur le gagnant qu'il pense, le marché atteint les 30k somme misé et le gagnant est surement deja ecrit, a 1 minute un parti prend le dessus, le meilleur moment pour sell c a 10 s de la fin car on sait jamais si y'a qlq qui est baraqué de tune qui met tt dans la crypto ou retire tt
+-Etre automatique
+-Python ou typescript
+-Mise sur le up et down en fonction des mouvement de masse
+-Met le plus au début et a l'ouverture du marché quand les volume sont bas
+-fait attention a l'argent mis sur le marché et a l'influence que peut avoir son impacte monétaire en fonction de l'argent misé au total par les gens (y'a ecrit normalement cb d'argent est mise en jeu)
+-La somme maximal a mettre ne doit pas étre indiscret, le bot doit étre discret et de preference ne pas degouté les gens
+-il est donc preferable d'abordé une strategie ou le bot n'est pas omnipresent tt au long mais qu'a certains moments
 
-le bot doit cherche 1.3 qd il peut, mais la plupart du temps c du 1.1 ou 1.2, il doit mettre au bon moments,
-il fait attention et regarde si le marché est monopolisé par une personne, ou que des petites personnes sont trop grosses somme pr déterminé ce qu'il fait a la fin, a la fin d'ailleur c 1.1 a cherché ou 1.3, c mieux de faire attention
+-il comprend que entre 1 minute et la quinzieme, le trade n'est pas du tout le meme
+s'adapte en consequence 
+
+(a 15 minute les tensions sont basse, parfois le cours gagne ou perd enormement, ça laisse quand meme de l'espoir au gens par la suite) (a 10 minute, le gagnant commence a se faire voir, les trades sont calme mais un parti peut gagné mais en tout cas, ça change bcp de coté entre up et l'autre), a 5 minute ça eclate et tt le monde mise sur le gagnant qu'il pense, le marché atteint les 30k somme misé et le gagnant est surement deja ecrit, a 1 minute un parti prend le dessus, le meilleur moment pour sell c a 10 s de la fin car on sait jamais si y'a qlq qui est baraqué de tune qui met tt dans la crypto ou retire tt)
+
+-le bot doit cherche 1.3 qd il peut, mais la plupart du temps c du 1.1 ou 1.2, il doit mettre au bon moments
+-il fait attention et regarde si le marché est monopolisé par une personne, ou que des petites personnes sont trop grosses somme pr déterminé ce qu'il fait a la fin, a la fin d'ailleur c 1.1 a cherché ou 1.3, c mieux de faire attention
